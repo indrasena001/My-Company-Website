@@ -1,7 +1,7 @@
 # My-Company-Website
 
-https://indracybertech.totelligence.in/
-
+[https://indracybertech.totelligence.in/
+](https://indracybertechsolutions.netlify.app/)
 
 Here is link of the website to Access my content on the internet,
 
